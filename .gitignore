@@ -1,0 +1,9 @@
+# Ignorar dependencias
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+# Otros archivos que no quieras subir
+.env
+dist/
+build/
